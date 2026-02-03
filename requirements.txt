@@ -1,0 +1,16 @@
+tqdm
+imageio[ffmpeg]
+jaxtyping
+tyro
+kiui
+opencv-python
+trimesh
+scipy
+huggingface-hub[torch]>=0.22
+torchsnooper
+matplotlib==3.8.4
+gpustat
+plyfile
+alphashape
+scikit-image
+piqa
